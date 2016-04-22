@@ -27,7 +27,7 @@ public class FragmentModule implements OctoberFragmentModule {
 }
 ```
 
-> These classes are mandatory and you'll get some insight about them in next steps, for now just keep reading.
+> These classes are mandatory and you'll get some insight about them in next steps, but for now just keep reading.
 
 Once these modules are created, you will need to annotate your Application class with an **October** annotation, and initialize the framework in the `onCreate()` method.
 
