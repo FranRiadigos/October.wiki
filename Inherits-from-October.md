@@ -1,6 +1,6 @@
 There are four main classes your will inherit from in order to let **October** handling the MVP system.
 <br>These classes are:
-* [OctoberActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberActivity.java#L29)
+* [OctoberActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberActivity.java#L36)
 * [OctoberCompatActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberCompatActivity.java)
 * [OctoberFragment](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberFragment.java)
 * [OctoberPresenter](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberPresenter.java)
