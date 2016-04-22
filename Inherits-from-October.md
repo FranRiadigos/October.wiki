@@ -1,0 +1,58 @@
+There are four main classes your will inherit from in order to let **October** handling the MVP system.
+<br>These classes are:
+* [OctoberActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberActivity.java)
+* [OctoberCompatActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberCompatActivity.java)
+* [OctoberFragment](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberFragment.java)
+* [OctoberPresenter](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberPresenter.java)
+
+To be independent from the framework, you should create your own _Base_ classes that inherit from **October**. If you do so, later you will not have any problem in changing the framework or using another architecture.
+
+> Also it is recommended creating those _Base_ classes, because you can implement or/and override some useful methods you will need later.
+
+Lets see some example codes of them:
+
+```java
+/**
+ * This class should be the base class for all of your Activity classes.
+ * You will need to pass a Presenter Interface as a parameterized argument.
+ */
+public class BaseActivity<P extends Presentable> extends OctoberActivity<P> {
+
+    @Override
+    public void showMessage(@NonNull String msg) {
+        // implement your own show message logic
+    }
+
+    @Override
+    public void showError(@NonNull String msg) {
+        // implement your own show error logic
+    }
+
+    @Override
+    public void showWarning(@NonNull String msg) {
+        // implement your own show warning logic
+    }
+
+    @Override
+    public void showLoading() {
+        // implement your own show loading logic
+    }
+
+    @Override
+    public void hideLoading() {
+        // implement your own show loading logic
+    }
+}
+```
+
+This is almost the same code for `OctoberCompatActivity` and `OctoberFragment`.
+
+```java
+/**
+ * This class should be the base class for all of your Presenter classes.
+ * You will need to pass a View Interface as a parameterized argument.
+ */
+public class BasePresenter<V extends Viewable> extends OctoberPresenter<V> {
+    // initialize here any custom logic
+}
+```
