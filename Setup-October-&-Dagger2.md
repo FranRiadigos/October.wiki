@@ -1,8 +1,8 @@
-October encourage the use of Dependency Inversion through Dependency Injection using Dagger 2.
+**October** encourage the use of _Dependency Inversion_ through _Dependency Injection_ using **Dagger2**.
 
-By default you will need to create 3 Dagger modules, each one per strategic scope defined by October, which are `@Singleton` , `@PerActivity` and `@PerFragment`.
+By default, you will need to create three **Dagger2** modules, each one per each strategic scope defined by **October**, which are [@Singleton](http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html), [@PerActivity](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerActivity.java) and [@PerFragment](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerFragment.java).
 
-To do that it's recommended to create those files in a package like `~/di/module`.
+To do that properly, it's recommended to create those files in a package like `~/di/module`.
 
 You can just copy the following codes for each classes and create them in your project packaging.
 
@@ -29,7 +29,7 @@ public class FragmentModule implements OctoberFragmentModule {
 
 These classes are mandatory and you'll get some insight about them in next steps, for now just keep reading.
 
-Once these modules are created, you will need to annotate your Application class with an October annotation, and initialize the framework in the `onCreate()` method.
+Once these modules are created, you will need to annotate your Application class with an **October** annotation, and initialize the framework in the `onCreate()` method.
 
 If you don't have created already an Application class, please create it. After that, your Application class should looks like this one:
 
