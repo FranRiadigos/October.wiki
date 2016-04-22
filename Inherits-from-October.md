@@ -13,7 +13,7 @@ Lets see some example codes of them:
 
 ```java
 /**
- * This class should be the base class for all of your Activity classes.
+ * This BaseActivity class should be the one for all of your Activity classes.
  * You will need to pass a Presenter Interface as a parameterized argument.
  */
 public class BaseActivity<P extends Presentable> extends OctoberActivity<P> {
@@ -49,7 +49,7 @@ This is almost the same code for `OctoberCompatActivity` and `OctoberFragment`.
 
 ```java
 /**
- * This class should be the base class for all of your Presenter classes.
+ * This BasePresenter class should be the one for all of your Presenter classes.
  * You will need to pass a View Interface as a parameterized argument.
  */
 public class BasePresenter<V extends Viewable> extends OctoberPresenter<V> {
