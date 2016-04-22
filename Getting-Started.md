@@ -3,5 +3,5 @@ In order to start using the October framework, you need to setup your project to
 This article will cover the following steps:
 
 1. [Setup October & Dagger2](https://github.com/kuassivi/October/wiki/Setup-October-&-Dagger2)
-2. [Wrapping October](asd)
-3. [First MVP Activity](asd)
+2. [Wrapping October](https://github.com/kuassivi/October/wiki/)
+3. [First MVP Activity](https://github.com/kuassivi/October/wiki/)
