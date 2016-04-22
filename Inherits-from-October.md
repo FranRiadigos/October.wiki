@@ -45,7 +45,7 @@ public class BaseActivity<P extends Presentable> extends OctoberActivity<P> {
 }
 ```
 
-This is almost the same code for `OctoberCompatActivity` and `OctoberFragment`.
+This is almost the same code for `BaseCompatActivity` and `BaseFragment`.
 
 ```java
 /**
