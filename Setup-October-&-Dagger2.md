@@ -4,7 +4,7 @@ By default, you will need to create three _Dagger2_ modules, each one per each s
 
 To do that properly, it's recommended to create those files in a package like `~/di/module`.
 
-You can just copy the following codes of each classes and create them in your project packaging.
+For now, you can just copy the following codes of each classes and create them in your project packaging.
 
 ```java
 @Module
