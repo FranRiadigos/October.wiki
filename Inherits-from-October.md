@@ -1,9 +1,9 @@
 There are four main classes your will inherit from in order to let **October** handling the MVP system.
 <br>These classes are:
 * [OctoberActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberActivity.java#L36)
-* [OctoberCompatActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberCompatActivity.java)
-* [OctoberFragment](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberFragment.java)
-* [OctoberPresenter](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberPresenter.java)
+* [OctoberCompatActivity](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberCompatActivity.java#L39)
+* [OctoberFragment](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberFragment.java#L37)
+* [OctoberPresenter](https://github.com/kuassivi/October/blob/master/october/src/main/java/com/kuassivi/october/mvp/OctoberPresenter.java#L19)
 
 To be independent from the framework, you should create your own _Base_ classes that inherit from **October**. If you do so, later you will not have any problem in changing the framework or using another architecture.
 
