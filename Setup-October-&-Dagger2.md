@@ -52,5 +52,5 @@ We have finished!, no more configurations needed.
 <br>Ideally you should be able now to use October, but let continue and see some few more customization you can do.
 
 <p align="right">
-  <a href="https://github.com/kuassivi/October/wiki/">>> Next</a>
+  <a href="https://github.com/kuassivi/October/wiki/Inherits-from-October">>> Next</a>
 </p>
