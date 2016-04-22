@@ -1,6 +1,6 @@
-**October** encourage the use of _Dependency Inversion_ through _Dependency Injection_ using **Dagger2**.
+**October** encourage the use of Dependency Inversion through Dependency Injection using _Dagger2_.
 
-By default, you will need to create three **Dagger2** modules, each one per each strategic scope defined by **October**, which are [@Singleton](http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html), [@PerActivity](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerActivity.java) and [@PerFragment](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerFragment.java).
+By default, you will need to create three _Dagger2_ modules, each one per each strategic scope defined by **October**, which are [@Singleton](http://docs.oracle.com/javaee/6/api/javax/ejb/Singleton.html), [@PerActivity](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerActivity.java) and [@PerFragment](https://github.com/kuassivi/October/blob/master/october-core/src/main/java/com/kuassivi/october/annotation/PerFragment.java).
 
 To do that properly, it's recommended to create those files in a package like `~/di/module`.
 
