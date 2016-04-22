@@ -2,6 +2,6 @@ In order to start using the October framework, you need to setup your project to
 
 This article will cover the following steps:
 
-* Setup October & Dagger
-* October base classes
-* First MVP Activity
+1. [Setup October & Dagger](asd)
+2. [Wrapping October](asd)
+3. [First MVP Activity](asd)
