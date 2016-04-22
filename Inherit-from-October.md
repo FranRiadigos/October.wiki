@@ -9,7 +9,7 @@ To be independent from the framework, you should create your own _Base_ classes 
 
 > Also it is recommended creating those _Base_ classes, because you can implement or/and override some useful methods you will need later.
 
-Lets see some example codes of them:
+Lets see how a `BaseActivity` looks like:
 
 ```java
 /**
@@ -46,6 +46,8 @@ public class BaseActivity<P extends Presentable> extends OctoberActivity<P> {
 ```
 
 This is almost the same code for `BaseCompatActivity` and `BaseFragment`.
+
+Lets see how a `BasePresenter` looks like:
 
 ```java
 /**
