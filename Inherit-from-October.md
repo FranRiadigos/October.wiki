@@ -60,5 +60,5 @@ public class BasePresenter<V extends Viewable> extends OctoberPresenter<V> {
 ```
 
 <p align="right">
-  <a href="https://github.com/kuassivi/October/wiki/">>> Next</a>
+  <a href="https://github.com/kuassivi/October/wiki/First-MVP-Activity">>> Next</a>
 </p>
