@@ -56,3 +56,7 @@ public class BasePresenter<V extends Viewable> extends OctoberPresenter<V> {
     // initialize here any custom logic
 }
 ```
+
+<p align="right">
+  <a href="https://github.com/kuassivi/October/wiki/">>> Next</a>
+</p>
